@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "penfold"
+version = "0.1.2"
+description = "Tools for hunting vulnerabilities in OpenBSD-shaped C codebases."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Stuart Thomas", email = "stuart.thomas@triageforge.co.uk" },
+]
+keywords = ["openbsd", "vulnerability-research", "static-analysis", "cfg", "spectral"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Information Technology",
+    "Operating System :: POSIX :: BSD :: OpenBSD",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = [
+    "libclang>=16",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "networkx>=3.0",
+    "pyserial>=3.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "ruff>=0.4",
+]
+
+[project.urls]
+Homepage = "https://triageforge.co.uk"
+Source = "https://github.com/jetnoir/penfold"
+Documentation = "https://github.com/jetnoir/penfold/tree/main/docs"
+"Methodology paper (Calculator Discipline)" = "https://doi.org/10.5281/zenodo.20393083"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["penfold*"]
+exclude = ["tests*", "deprecated*", "examples*", "docs*"]
