@@ -89,8 +89,8 @@ OpenBSD tree. The four landed disclosures (OSPFD-001, OSPF6D-001, SNMPD-001,
 EIGRPD-001) were handled by the project's maintainers in their public
 capacity — Claudio Jeker (`cjeker@`) committed the OSPFD-001 and OSPF6D-001
 fixes in `-current` on 2026-05-19; Martijn van Duren (`martijn@`) committed
-the SNMPD-001 fix on 2026-05-21; Theo de Raadt (`deraadt@`) and Tobias
-Brunner (`tb@`) signed off the patches. None of these people endorse penfold
+the SNMPD-001 fix on 2026-05-21; Theo de Raadt (`deraadt@`) and Theo
+Buehler (`tb@`) signed off the patches. None of these people endorse penfold
 or have any involvement with this package; they are credited here only for
 the work of theirs that made the methodology lessons in penfold possible.
 
